@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Daily Meme</string>
+    <string name="next_meme">NEXT MEME</string>
+    <string name="section_folder">Meme folder</string>
+    <string name="choose_folder">Choose</string>
+    <string name="change_folder">Change</string>
+    <string name="section_friend">Send to</string>
+    <string name="friend_name_hint">Friend\'s name</string>
+    <string name="phone_hint">WhatsApp number</string>
+    <string name="phone_help">With country code, e.g. +90 555 123 45 67</string>
+    <string name="section_time">Daily reminder</string>
+    <string name="time_help">A notification with a random meme</string>
+    <string name="tap_to_change">Tap the time to change it</string>
+    <string name="enabled">Daily notification on</string>
+    <string name="exact_hint">It may arrive a few minutes late.</string>
+    <string name="allow_exact">Fix</string>
+    <string name="send_now">Send one now</string>
+    <string name="show_notification">Preview the notification</string>
+    <string name="reset_history">Reset sent history</string>
+</resources>
