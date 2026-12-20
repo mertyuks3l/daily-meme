@@ -163,16 +163,22 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun sendNow() {
-        when (val pick = MemeFolder.pickRandom(this, prefs)) {
-            is Pick.Found -> {
-                prefs.currentMemeId = pick.meme.id
-                startActivity(
-                    Intent(this, SendActivity::class.java).putExtra(SendActivity.EXTRA_MEME_ID, pick.meme.id),
-                )
+        thread {
+            val pick = MemeFolder.pickRandom(this, prefs)
+            runOnUiThread {
+                when (pick) {
+                    is Pick.Found -> {
+                        prefs.currentMemeId = pick.meme.id
+                        startActivity(
+                            Intent(this, SendActivity::class.java)
+                                .putExtra(SendActivity.EXTRA_MEME_ID, pick.meme.id),
+                        )
+                    }
+                    Pick.NoFolder -> snack("Choose the meme folder first")
+                    Pick.EmptyFolder -> snack("No pictures or videos in the folder")
+                    Pick.AllSent -> snack("Every meme was already sent. Add more or reset the history.")
+                }
             }
-            Pick.NoFolder -> snack("Choose the meme folder first")
-            Pick.EmptyFolder -> snack("No pictures or videos in the folder")
-            Pick.AllSent -> snack("Every meme was already sent. Add more or reset the history.")
         }
     }
 

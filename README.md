@@ -18,7 +18,7 @@ Tap it and WhatsApp opens in your friend's chat with the meme attached. Just pre
 ## How it works
 - Notification buttons: **Send** opens WhatsApp; **Another one** swaps in a different meme.
 - A meme counts as sent when you tap Send, and won't be picked again. "Reset sent history" clears that.
-- Pictures, GIFs and videos at the top level of the folder are used (not subfolders).
+- Pictures, GIFs and videos in the folder and all its subfolders are used (hidden folders like `.thumbnails` are skipped).
 - On Xiaomi/Huawei/Samsung phones, if the notification stops coming, set the app's battery
   usage to "Unrestricted" / allow autostart.
 
