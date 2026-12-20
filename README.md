@@ -23,6 +23,11 @@ Tap it and WhatsApp opens in your friend's chat with the meme attached. Just pre
   usage to "Unrestricted" / allow autostart.
 
 ## Build
-`./gradlew assembleDebug` (needs the Android SDK; path in `local.properties`).
+Needs the Android SDK (path in `local.properties`).
+
+- Debug: `./gradlew assembleDebug`
+- Release: `./gradlew assembleRelease`. It is signed with the key named in `keystore.properties`
+  (`storeFile`, `storePassword`, `keyAlias`, `keyPassword`), which is not in the repo.
+  Without that file the release APK comes out unsigned.
 
 Icons are from Google's Material Icons (Apache License 2.0).
